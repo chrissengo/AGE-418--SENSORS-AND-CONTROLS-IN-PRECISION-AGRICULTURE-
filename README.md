@@ -2,16 +2,13 @@ CHRISTOPHER RASTON SENGO
 AGE/D/2023/0005
 COURSE CODE: AGE 418
 
-
 ASSIGNMENT TITTLE:  INTEGRATED REMOTE SENSING FOR ASSESSING SEASONAL 
 CROPPING PATTERNS, VEGETATION DYNAMICS, AND CLIMATE–CROP 
 INTERACTIONS IN KONDOA AND BAHI DISTRICTS, DODOMA REGION, 
 TANZANIA (2016–2026) 
 
-
 STUDY AREA
 The study was conducted in Kondoa and Bahi Districts, Dodoma Region, Tanzania. 
-
 
 GENERAL OBJECTIVE 
 To assess seasonal cropping patterns, vegetation dynamics and climate–crop interactions in 
@@ -29,5 +26,6 @@ Sentinel-1 GRD
 Sentinel-2 Level-2A 
 CHIRPS
 ERA5-Land
+
 
 
