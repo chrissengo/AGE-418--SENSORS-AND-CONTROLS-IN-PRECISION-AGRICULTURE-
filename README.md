@@ -27,6 +27,8 @@ Sentinel-2 Level-2A ,
 CHIRPS,
 ERA5-Land,
 NBS Administrative boundaries.
+
+The PDF File uploaded is of a technical report and the JavaScripts uploaded are the codes for each section as aligned in the assignment.
 LINK OF GEOTIFF FILES OF RESULTS: https://drive.google.com/drive/folders/1p2SQ1UVuv7uO-x4tXo_50dNVWt6wz2dY?usp=drive_link
 LINK OF STATISTICAL DATA: https://drive.google.com/drive/folders/1dfW7mRiyd1zrf3UQwI8vlPVDXQwIMzM0?usp=drive_link
 
