@@ -22,10 +22,12 @@ periods. -To integrate climate and satellite-derived information to identify opp
 agriculture and improved agricultural management.
 
 DATA SOURCES
-Sentinel-1 GRD 
-Sentinel-2 Level-2A 
-CHIRPS
-ERA5-Land
-NBS Administrative boundaries
+Sentinel-1 GRD, 
+Sentinel-2 Level-2A ,
+CHIRPS,
+ERA5-Land,
+NBS Administrative boundaries.
+LINK OF GEOTIFF FILES OF RESULTS: https://drive.google.com/drive/folders/1p2SQ1UVuv7uO-x4tXo_50dNVWt6wz2dY?usp=drive_link
+LINK OF STATISTICAL DATA: https://drive.google.com/drive/folders/1dfW7mRiyd1zrf3UQwI8vlPVDXQwIMzM0?usp=drive_link
 
 
