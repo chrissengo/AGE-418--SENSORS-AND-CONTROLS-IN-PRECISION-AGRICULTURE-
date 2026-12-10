@@ -10,7 +10,7 @@ TANZANIA (2016–2026)
 STUDY AREA
 The study was conducted in Kondoa and Bahi Districts, Dodoma Region, Tanzania. 
 
-GENERAL OBJECTIVE 
+GENERAL OBJECTIVE.
 To assess seasonal cropping patterns, vegetation dynamics and climate–crop interactions in 
 Kondoa and Bahi Districts using integrated Sentinel-1, Sentinel-2, CHIRPS and ERA5-Land 
 datasets from 2016 to 2026. 
